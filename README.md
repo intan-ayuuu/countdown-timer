@@ -36,7 +36,7 @@ countdown-timer-2/
 
 ## Live Demo
 
-Coming soon!
+https://intan-ayuuu.github.io/countdown-timer/
 
 ---
 
