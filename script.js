@@ -76,6 +76,11 @@ function updateTimer() {
 
 const savedDate = localStorage.getItem("targetDate");
 if (savedDate) {
-  inputEl.value = savedDate;
-  startTimer();
+    const parsedTime = new Date(savedDate).getTime();
+    if (parsedTime > Date.now()){
+        inputEl.value = savedDate;
+        startTimer();
+    } else {
+        localStorage.removeItem("targetDate");
+    }
 }
