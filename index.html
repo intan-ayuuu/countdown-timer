@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <main class="container-wrapper">
+        <header class="title">
+            <span class="decoration">&#9733; Countdown &#9733;</span>
+            <h1>Countdown</h1>
+            <span class="sub-title">Your Special Event</span>
+        </header>
+        <section class="date-container">
+            <div class="date-input-wrapper">
+                <label for="target-date">Target: </label>
+                <input type="datetime-local" id="target-date">
+            </div>
+            <div class="timer-container">
+                <div class="unit-time">
+                    <span class="num" id="days">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="unit-time">
+                    <span class="num" id="hours">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="unit-time">
+                    <span class="num" id="minutes">00</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="unit-time">
+                    <span class="num" id="seconds">00</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+            <div class="button-group">
+                <button class="start-btn" onclick="startTimer()">
+                    <span>&#9654;</span>
+                    <span>Start</span>
+                </button>
+                <button class="pause-btn" onclick="pauseBtn()">
+                    <span>&#9646;</span>
+                    <span>Pause</span>
+                </button>
+                <button class="reset-btn" onclick="resetBtn()">
+                    <span>&#8634;</span>
+                    <span>Reset</span>
+                </button>
+            </div>
+        </section>
+        <div class="box-msg">
+            <p id="status-msg">Please pick a date first! 📅</p>
+        </div>
+        <div class="visual-deco">
+            <div class="flower"></div>
+            <div class="flower"></div>
+            <div class="flower"></div>
+            <div class="flower"></div>
+            <div class="flower"></div>
+         </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
